@@ -1,0 +1,3 @@
+interface:
+  display_name: "Screenshot Review"
+  short_description: "Review recent macOS screenshots from ~/Documents/Screenshots"
